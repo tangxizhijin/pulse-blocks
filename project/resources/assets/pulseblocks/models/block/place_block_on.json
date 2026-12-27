@@ -1,0 +1,6 @@
+{
+  "parent": "pulseblocks:block/place_block",
+  "textures": {
+    "bottom": "pulseblocks:block/intake_on"
+  }
+}

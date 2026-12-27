@@ -1,0 +1,16 @@
+/project/build/
+/tests/classes/
+/run/
+/boot/
+/logs/
+/crash-reports/
+*.class
+*.log
+*.jar
+*.zip
+.idea/
+.vscode/
+.env
+.env.*
+Thumbs.db
+.DS_Store

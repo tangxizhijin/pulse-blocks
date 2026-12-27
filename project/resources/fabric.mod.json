@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "pulseblocks",
+  "version": "1.1.0+26.3",
+  "name": "Pulse Blocks",
+  "description": "Pickaxe Block and Place Block from 23w13a_or_b, activated by redstone.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.pulseblocks.PulseBlocks"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

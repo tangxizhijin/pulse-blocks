@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "pulseblocks:pickaxe_block"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "pulseblocks:blocks/pickaxe_block"
+}

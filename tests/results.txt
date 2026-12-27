@@ -1,0 +1,18 @@
+pulseblocks-1.1.0+26.3.jar SHA256 658EC3DE94E923FD7BAD1640C7EAD41003B0F96BDA4ED8AA8ADD2C9092BD2578
+[01:49:11] [main/INFO]: Loading Minecraft 26.3 with Fabric Loader 0.20.1
+	- fabric-api 0.169.0+26.3
+	- pulseblocks 1.1.0+26.3
+[01:49:17] [Server thread/INFO]: [STDOUT]: PASS registration, pickaxe tags and recipes
+[01:49:17] [Server thread/INFO]: [STDOUT]: PASS one pulse removed Block{minecraft:bedrock}
+[01:49:17] [Server thread/INFO]: [STDOUT]: PASS one pulse removed Block{minecraft:nether_portal}
+[01:49:17] [Server thread/INFO]: [STDOUT]: PASS one pulse removed Block{minecraft:end_portal}
+[01:49:17] [Server thread/INFO]: [STDOUT]: PASS one pulse removed Block{minecraft:end_gateway}
+[01:49:17] [Server thread/INFO]: [STDOUT]: PASS one pulse removed Block{minecraft:end_portal_frame}
+[01:49:17] [Server thread/INFO]: [STDOUT]: PASS one pulse removed Block{minecraft:barrier}
+[01:49:17] [Server thread/INFO]: [STDOUT]: PASS creative tab, drops, six axes for both machines and observer orientation
+[01:49:17] [Server thread/INFO]: [STDOUT]: PASS bedrock, obsidian, extended piston head, short pulse
+[01:49:17] [Server thread/INFO]: [STDOUT]: PASS no ejection or consumption for obstruction, unsupported plant, non-block and loose item
+[01:49:17] [Server thread/INFO]: [STDOUT]: PASS held power, fresh pulse after obstruction, exactly one consumed on success
+[01:49:17] [Server thread/INFO]: All 1 required tests passed :)
+[01:49:22] [main/INFO]: [STDOUT]: PASS item, 12 variants, models and textures: pickaxe_block
+[01:49:22] [main/INFO]: [STDOUT]: PASS item, 12 variants, models and textures: place_block

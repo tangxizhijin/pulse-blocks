@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "#": "minecraft:cobblestone",
+    "R": "minecraft:redstone",
+    "P": "minecraft:diamond_pickaxe"
+  },
+  "pattern": [
+    "#P#",
+    "# #",
+    "#R#"
+  ],
+  "result": {
+    "id": "pulseblocks:pickaxe_block"
+  }
+}

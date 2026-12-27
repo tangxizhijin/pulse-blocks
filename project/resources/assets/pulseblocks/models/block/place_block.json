@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/observer",
+  "textures": {
+    "front": "pulseblocks:block/place_block_front",
+    "particle": "pulseblocks:block/place_block_front",
+    "top": "pulseblocks:block/arrow",
+    "bottom": "pulseblocks:block/intake"
+  }
+}

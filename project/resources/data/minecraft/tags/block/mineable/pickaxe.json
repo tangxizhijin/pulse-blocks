@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "pulseblocks:pickaxe_block",
+    "pulseblocks:place_block"
+  ]
+}

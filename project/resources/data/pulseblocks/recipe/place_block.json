@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "#": "minecraft:cobblestone",
+    "R": "minecraft:redstone",
+    "H": "minecraft:hopper",
+    "B": "minecraft:bow"
+  },
+  "pattern": [
+    "#H#",
+    "#R#",
+    "#B#"
+  ],
+  "result": {
+    "id": "pulseblocks:place_block"
+  }
+}

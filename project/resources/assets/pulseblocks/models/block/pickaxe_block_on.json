@@ -1,0 +1,6 @@
+{
+  "parent": "pulseblocks:block/pickaxe_block",
+  "textures": {
+    "bottom": "minecraft:block/observer_back_on"
+  }
+}
